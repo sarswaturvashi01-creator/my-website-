@@ -1,0 +1,115 @@
+{
+  "blogs": [
+    {
+
+    "id": 1,
+    "title": "Introduction to JavaScript",
+    "author": "Amit Sharma",
+    "date": "2026-06-01",
+    "category": "Programming",
+    "image": "https://picsum.photos/300/200?random=1",
+    "description": "Learn the basics of JavaScript, variables, functions, and loops.",
+    "content": "JavaScript is a popular programming language used to create interactive websites. It allows developers to add dynamic behavior to web pages. In this blog, you will learn about variables, data types, functions, loops, and conditional statements. JavaScript is essential for modern web development and works with HTML and CSS to build powerful applications.",
+    "tags": ["JavaScript", "Programming", "Web Development"]
+  },
+  {
+    "id": 2,
+    "title": "Getting Started with SvelteKit",
+    "author": "Priya Singh",
+    "date": "2026-06-02",
+    "category": "Web Development",
+    "image": "https://picsum.photos/300/200?random=2",
+    "description": "A beginner's guide to setting up and building applications with SvelteKit.",
+    "content": "SvelteKit is a framework for building fast and modern web applications. It provides file-based routing, server-side rendering, and API support. This blog explains how to install SvelteKit, create routes, and build components efficiently.",
+    "tags": ["SvelteKit", "Frontend", "JavaScript"]
+  },
+  {
+    "id": 3,
+    "title": "Understanding REST APIs",
+    "author": "Rahul Verma",
+    "date": "2026-06-03",
+    "category": "API",
+    "image": "https://picsum.photos/300/200?random=3",
+    "description": "Learn how REST APIs work and how clients communicate with servers.",
+    "content": "REST APIs allow applications to communicate over HTTP. Common methods include GET, POST, PUT, PATCH, and DELETE. APIs are widely used to exchange data between clients and servers.",
+    "tags": ["API", "REST", "Backend"]
+  },
+  {
+    "id": 4,
+    "title": "CSS Flexbox Guide",
+    "author": "Sneha Gupta",
+    "date": "2026-06-04",
+    "category": "CSS",
+    "image": "https://picsum.photos/300/200?random=4",
+    "description": "Master Flexbox to create responsive layouts with ease.",
+    "content": "Flexbox is a CSS layout module that makes it easy to align and distribute items within a container. Properties like justify-content, align-items, and flex-direction help create responsive designs.",
+    "tags": ["CSS", "Flexbox", "Frontend"]
+  },
+  {
+    "id": 5,
+    "title": "Introduction to Node.js",
+    "author": "Karan Mehta",
+    "date": "2026-06-05",
+    "category": "Backend",
+    "image": "https://picsum.photos/300/200?random=5",
+    "description": "Understand how Node.js allows JavaScript to run on the server.",
+    "content": "Node.js is a JavaScript runtime built on Chrome's V8 engine. It is used to build scalable backend applications and APIs using JavaScript.",
+    "tags": ["Node.js", "Backend", "JavaScript"]
+  },
+  {
+    "id": 6,
+    "title": "MongoDB Basics",
+    "author": "Neha Kapoor",
+    "date": "2026-06-06",
+    "category": "Database",
+    "image": "https://picsum.photos/300/200?random=6",
+    "description": "Learn how to store and manage data using MongoDB.",
+    "content": "MongoDB is a NoSQL database that stores data in JSON-like documents. It is flexible, scalable, and commonly used with Node.js applications.",
+    "tags": ["MongoDB", "Database", "NoSQL"]
+  },
+  {
+    "id": 7,
+    "title": "Async JavaScript Explained",
+    "author": "Vikas Yadav",
+    "date": "2026-06-07",
+    "category": "Programming",
+    "image": "https://picsum.photos/300/200?random=7",
+    "description": "Understand callbacks, promises, and async/await in JavaScript.",
+    "content": "Asynchronous programming allows JavaScript to handle tasks like API requests without blocking execution. Promises and async/await simplify asynchronous code.",
+    "tags": ["JavaScript", "Async", "Promises"]
+  },
+  {
+    "id": 8,
+    "title": "Responsive Web Design",
+    "author": "Anjali Mishra",
+    "date": "2026-06-08",
+    "category": "Frontend",
+    "image": "https://picsum.photos/300/200?random=8",
+    "description": "Create websites that look great on mobile, tablet, and desktop devices.",
+    "content": "Responsive design uses media queries, flexible layouts, and relative units to ensure websites adapt to different screen sizes.",
+    "tags": ["Responsive Design", "CSS", "Frontend"]
+  },
+  {
+    "id": 9,
+    "title": "Git and GitHub for Beginners",
+    "author": "Rohit Kumar",
+    "date": "2026-06-09",
+    "category": "Tools",
+    "image": "https://picsum.photos/300/200?random=9",
+    "description": "Learn version control and collaboration using Git and GitHub.",
+    "content": "Git is a version control system that tracks code changes, while GitHub is a platform for hosting repositories and collaborating with developers.",
+    "tags": ["Git", "GitHub", "Version Control"]
+  },
+  {
+    "id": 10,
+    "title": "Introduction to Web APIs",
+    "author": "Pooja Arora",
+    "date": "2026-06-10",
+    "category": "API",
+    "image": "https://picsum.photos/300/200?random=10",
+    "description": "Discover how Web APIs help applications communicate and exchange data.",
+    "content": "Web APIs provide a way for applications to interact and share data over the internet. They are widely used in modern web and mobile applications.",
+    "tags": ["API", "Web", "Development"]
+  }
+]
+}
